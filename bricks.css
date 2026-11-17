@@ -1,3 +1,4 @@
+@media screen and (max-width: 768px){
 span{font-family: 'Times New Roman', Times, serif;
        font-weight:bold;
      color: rgba(12, 60, 236, 0.966);
@@ -47,12 +48,15 @@ ol{font-family:'Times New Roman', Times, serif;
 
 #banner{width: 109px;
       height: 100px;}
-#img1,#img2{height: 300px;
-      width:500px;
-         display: inline-block;
-         gap:50px;
-      }
-#img1{margin:50px}
+#img1,#img2{
+    width:45%;
+    height:auto;
+    display:inline-block;
+}
+#img1{
+    margin:3%;
+}
+      
 h2{color:#000;
    font-family:'comic sans ms', cursive, sans-serif;
    font-weight: bold;
@@ -98,7 +102,8 @@ header{
 #about,#contacts,#services,#location,#shop,#hours,#charges{scroll-margin-top: 115px;}
 #top{border: 1px solid #C04000 ;
       box-sizing: border-box;
-      height: 500px;
+       height:auto;
+    min-height:500px;
       width:100%;
       border-radius: 50px;
       background-color:#000;
@@ -113,14 +118,14 @@ header{
       color:#FFF;
       border:0px none;
       heiht:600px;
-      width:600px;
+      width:45%;
       text-align: center;
 
 }
 section{display:flex;
          justify-content:space-around;
          align-items:center;
-         gap:100px;
+         gap:5%;
          margin-top: 50px;}
 body{background-color:gainsboro;
      height: 100%;
@@ -134,7 +139,8 @@ body{background-color:gainsboro;
       }
 #why{border: 1px solid gainsboro;
       box-sizing: border-box;
-      height: 500px;
+      height:auto;
+    min-height:500px;
       width:100%;
       display: flex;
       align-items:flex-start;
@@ -145,8 +151,9 @@ body{background-color:gainsboro;
 div1{position: relative;
      top:110px;}  
 #imgz{border: 1px dotted blue;
-      height:350px;
-      width:400px;
+      height:70%;
+      width:40%;
+       min-height:300px;
       border-radius: 100px;
       margin:0px 100px 0px 0px;
       animation:bgSlide 25s infinite;}
@@ -168,7 +175,7 @@ div1{position: relative;
 #pimgz{display:flex;
       justify-content:space-between;
       align-items:center;
-      gap:100px;}
+      gap:5%;}
 #link{text-align:center;
       font-size:large;}
 
@@ -186,8 +193,8 @@ footer{border: 1px solid gainsboro;
       }          
 #contacts,#location,#hours{
        border: 0px none;
-          height:400px;
-           width:400px;
+          width:30%;
+    height:auto;
           text-align: center;
           box-sizing: border-box;
           font-family:'comic sans ms', cursive, sans-serif;}
@@ -197,7 +204,7 @@ footer{border: 1px solid gainsboro;
       }         
 #socials{border-top:rgb(360,140,0) 1px dotted;
          border-bottom:rgb(360,140,0) 1px dotted;
-         padding:10px 400px 10px 400px;
+         padding:2% 10%;
       }
 #icons{display:flex;
       border:0px none;
@@ -205,7 +212,8 @@ footer{border: 1px solid gainsboro;
       align-items:center;
       gap:50px;
       height:70px;
-      width:600px;
+      width:60%;
+    margin:5% auto;
       background-color: #FFF;
       border-radius: 50px;
       box-sizing: border-box;
@@ -222,7 +230,7 @@ footer{border: 1px solid gainsboro;
 #shopimg{display:flex;
           justify-content:space-around;
           align-items:center;
-          gap:100px;
+          gap:5%;
           margin:50px 0px 50px 0px;} 
 
 
