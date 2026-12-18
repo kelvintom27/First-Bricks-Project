@@ -185,7 +185,16 @@ footer{border: 1px solid gainsboro;
       display:flex;
       justify-content:space-around;
       align-items:flex-start;
-      }          
+      }  
+#reach{
+      font-family:'Times New Roman', 'Times New Roman', Times, serif, sans-serif;
+      font-weight: semi-bold;
+      color:#000;
+      font-size: 22px;
+      gap: 50px;
+      box-sizing: border-box;
+      padding-top: 20px;
+}    
 #contacts,#location,#hours{
        border: 0px none;
           height:400px;
@@ -226,6 +235,14 @@ footer{border: 1px solid gainsboro;
           align-items:center;
           gap:100px;
           margin:50px 0px 50px 0px;} 
+#shoptxt{
+      font-family:'Times New Roman', 'Times New Roman', Times, serif, sans-serif;
+      font-weight: semi-bold;
+      color:#000;
+      font-size: 22px;
+      gap: 50px;
+      box-sizing: border-box;
+      padding-top: 20px;}
 
 /* ===================================
    RESPONSIVE WEBSITE CONFIGURATION
